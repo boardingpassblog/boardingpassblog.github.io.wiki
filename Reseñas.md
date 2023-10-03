@@ -16,7 +16,7 @@ En esta sección, aprenderás cómo agregar la reseña para las entradas destaca
 | `title_carousel` | text  | Permite agregar un título para el carrusel de imágenes relacionado con la reseña. |
 | `image_carousel` | textarea | Permite agregar las rutas de las imágenes que se mostrarán en el carrusel de la reseña. |
 
-## ¿Cómo agregar entradas al directorio?
+## ¿Cómo agregar reseñas?
 
 1. Accede a [Prose](https://prose.io/).
 2. Inicia sesión en tu cuenta de GitHub y accede al repositorio del proyecto [boardingpassblog.github.io](https://prose.io/#boardingpassblog/boardingpassblog.github.io).
