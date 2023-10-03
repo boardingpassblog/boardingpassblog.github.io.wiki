@@ -3,7 +3,7 @@
 
 En esta sección, aprenderás cómo agregar nuevas publicaciones al sitio web de Boarding Pass utilizando la funcionalidad de Prose.io, una herramienta de edición de contenido que se integra con GitHub. Además, se describirán los diversos atributos que componen estas publicaciones y cómo utilizarlos para personalizar y enriquecer el contenido.
 
-# Atributos
+## Atributos
 
 | Parámetro | Elemento | Descripción |
 | --- | --- | --- |
@@ -23,3 +23,36 @@ En esta sección, aprenderás cómo agregar nuevas publicaciones al sitio web de
 | `author` | text | Permite ingresar el nombre del autor de la publicación. |
 | `categories` | multiselect | Permite seleccionar las categorías de la publicación. Es un campo de selección múltiple, donde se puede elegir una o varias categorías de la lista proporcionada. |
 | `audio` | text  | Este campo de texto permite indicar la ruta del archivo de audio relacionado con la publicación. |
+
+## ¿Cómo publicar un post?
+
+1. Accede a Prose.
+2. Inicia sesión en tu cuenta de GitHub y accede al repositorio del proyecto [boardingpassblog.github.io](https://prose.io/#boardingpassblog/boardingpassblog.github.io).
+3. En la rama principal (main), navega hasta la carpeta _posts.
+4. Crea un nuevo archivo.
+5. En el encabezado, que por defecto aparece como "Untitled", introduce el título que has elegido para la publicación.
+6. En el apartado "A New Post", borra el contenido predeterminado y coloca toda la información relacionada con la publicación.
+7. A continuación, selecciona los metadatos en la barra lateral derecha.
+8. Completa los campos relevantes y requeridos para personalizar el contenido de la publicación.
+9. Una vez que tengas toda la información necesaria, selecciona la opción "Guardar".
+10. En el campo para describir los cambios, añade un nombre para el commit y presiona el botón correspondiente.
+11. ¡Tu publicación estará lista!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
