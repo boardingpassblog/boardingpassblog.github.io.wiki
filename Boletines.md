@@ -31,6 +31,7 @@ En esta sección, te mostraré cómo agregar nuevos boletines al sitio web de Bo
 6. En el apartado "A New Post", borra el contenido predeterminado.
 7. A continuación, selecciona los metadatos en la barra lateral derecha.
 8. Completa los campos relevantes y requeridos para personalizar el contenido del boletín.
+9. Es importante tomar en cuenta, que se pueden incluir hasta 10 enlaces, pueden ser externos o internos del sitio web de Boarding Pass.
 9. Una vez que tengas toda la información necesaria, selecciona la opción "Guardar".
 10. En el campo para describir los cambios, añade un nombre para el commit y presiona el botón correspondiente.
 11. ¡Tu boletín estará listo!
