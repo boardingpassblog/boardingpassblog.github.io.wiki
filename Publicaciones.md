@@ -26,7 +26,7 @@ En esta sección, aprenderás cómo agregar nuevas publicaciones al sitio web de
 
 ## ¿Cómo publicar un post?
 
-1. Accede a Prose.
+① Accede a Prose.
 2. Inicia sesión en tu cuenta de GitHub y accede al repositorio del proyecto [boardingpassblog.github.io](https://prose.io/#boardingpassblog/boardingpassblog.github.io).
 3. En la rama principal (main), navega hasta la carpeta _posts.
 4. Crea un nuevo archivo.
