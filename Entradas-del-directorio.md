@@ -34,4 +34,4 @@ En esta sección, aprenderás cómo agregar nuevas entradas al directorio y util
 8. Completa los campos relevantes y requeridos para personalizar el contenido de la entrada destinada al directorio.
 9. Una vez que tengas toda la información necesaria, selecciona la opción "Guardar".
 10. En el campo para describir los cambios, añade un nombre para el commit y presiona el botón correspondiente.
-11. ¡Tu entrada estará lista!
+11. ¡Tu entrada al directorio estará lista!
