@@ -28,7 +28,7 @@ En esta sección, aprenderás cómo agregar nuevas publicaciones al sitio web de
 
 1. Accede a [Prose](https://prose.io/).
 2. Inicia sesión en tu cuenta de GitHub y accede al repositorio del proyecto [boardingpassblog.github.io](https://prose.io/#boardingpassblog/boardingpassblog.github.io).
-3. En la rama principal (main), navega hasta la carpeta _posts.
+3. En la rama principal (main), navega hasta la carpeta [_posts](https://prose.io/#boardingpassblog/boardingpassblog.github.io/tree/main/_posts).
 4. Crea un nuevo archivo.
 5. En el encabezado, que por defecto aparece como "Untitled", introduce el título que has elegido para la publicación.
 6. En el apartado "A New Post", borra el contenido predeterminado y coloca toda la información relacionada con la publicación.
