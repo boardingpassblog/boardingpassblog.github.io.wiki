@@ -22,7 +22,7 @@ En esta sección, aprenderás cómo agregar nuevas publicaciones al sitio web de
 | `image_carousel` | textarea | Este campo de texto permite agregar las rutas de las imágenes para el carrusel. Se puede ingresar una ruta de imagen por línea. |
 | `author` | text | Permite ingresar el nombre del autor de la publicación. |
 | `categories` | multiselect | Permite seleccionar las categorías de la publicación. Es un campo de selección múltiple, donde se puede elegir una o varias categorías de la lista proporcionada. |
-| `audio` | text  | Este campo de texto permite indicar la ruta del archivo de audio relacionado con la publicación. |
+| `audio` | text  | Este campo de texto permite indicar la ruta del archivo de audio relacionado con la publicación, si no se introduce un valor para este atributo, se colocó un audio por defecto proporcionado por el servicio de _responsivevoice_ el cual reproduce el contenido de la publicación. |
 
 ## ¿Cómo publicar un post?
 
