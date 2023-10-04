@@ -13,7 +13,7 @@ En esta sección de nuestro sitio web, te explicaremos cómo agregar efemérides
 
       > "5 de enero": ["Nueva efeméride 1", "Nueva efeméride 2"],
 
-Si ya existe una lista en esa fecha, simplemente agrega las nuevas efemérides separadas por comas dentro de los corchetes.
+      Si ya existe una lista en esa fecha, simplemente agrega las nuevas efemérides separadas por comas dentro de los corchetes.
 
 7. Si estás utilizando atributos individuales para una fecha en particular, agrega un nuevo atributo con la fecha como clave y la efeméride como valor. Por ejemplo:
 
