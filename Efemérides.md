@@ -16,8 +16,8 @@ En esta sección de nuestro sitio web, te explicaremos cómo agregar efemérides
       Si ya existe una lista en esa fecha, simplemente agrega las nuevas efemérides separadas por comas dentro de los corchetes.
 
 7. Si estás utilizando atributos individuales para una fecha en particular, agrega un nuevo atributo con la fecha como clave y la efeméride como valor. Por ejemplo:
-
-       > "5 de enero": ["Nueva efeméride"],
+ 
+       > "5 de enero": "Nueva efeméride 1",
 
 8. Guarda los cambios realizados en el archivo JSON, para ello selecciona la opción "Guardar".
 10. En el campo para describir los cambios, añade un nombre para el commit y presiona el botón correspondiente.
