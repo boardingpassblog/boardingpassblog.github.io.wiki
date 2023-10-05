@@ -7,11 +7,11 @@ Aquí encontrarás información sobre cómo agregar contenido, desde publicacion
 
 ## Secciones
 
-* Entérate: En esta sección, podrás acceder a publicaciones con la categoría "Entérate", donde encontrarás noticias, actualizaciones y artículos interesantes relacionados con el turismo en Venezuela.
-* Opinión: En la sección de "Opinión", podrás explorar publicaciones categorizadas como "Opinión" donde los usuarios comparten sus experiencias, recomendaciones y puntos de vista sobre los destinos turísticos en Venezuela.
-* Rutas: La sección de "Rutas" está dividida en cuatro categorías: "VIPs", "Terrestres", "Marítimas" y "Aéreas". En cada una de estas categorías, encontrarás publicaciones que detallan rutas turísticas específicas, proporcionando consejos.
-* Salte del radar: En la sección de "Salte del radar", podrás acceder a publicaciones con la categoría "Salte del radar".
-* Destinos: En la sección de "Destinos", encontrarás publicaciones con la categoría "Destinos". Explora cada publicación para obtener información completa y detallada sobre diversos destinos turísticos en Venezuela. 
-* Directorio: Nuestra sección de "Directorio" te permite acceder a una lista completa de empresas, lugares y servicios relacionados con el turismo en Venezuela. Utiliza el buscador interno y los filtros disponibles para encontrar fácilmente la información que necesitas.
-* Acerca: En la sección de "Acerca", encontrarás información detallada sobre Boarding Pass, incluyendo una descripción de nuestra empresa y los servicios que ofrecemos. Además, proporcionamos un tarifario para que puedas conocer nuestras opciones para beneficios adicionales.
-* Contacto: En la sección de "Contacto", hemos creado un formulario para que los usuarios puedan comunicarse con nosotros y enviarnos sus consultas, comentarios o sugerencias.
+* _**Entérate**_: En esta sección, podrás acceder a publicaciones con la categoría "Entérate", donde encontrarás noticias, actualizaciones y artículos interesantes relacionados con el turismo en Venezuela.
+* _**Opinión**_: En la sección de "Opinión", podrás explorar publicaciones categorizadas como "Opinión" donde los usuarios comparten sus experiencias, recomendaciones y puntos de vista sobre los destinos turísticos en Venezuela.
+* _**Rutas**_: La sección de "Rutas" está dividida en cuatro categorías: "VIPs", "Terrestres", "Marítimas" y "Aéreas". En cada una de estas categorías, encontrarás publicaciones que detallan rutas turísticas específicas, proporcionando consejos.
+* _**Salte del radar**_: En la sección de "Salte del radar", podrás acceder a publicaciones con la categoría "Salte del radar".
+* _**Destinos**_: En la sección de "Destinos", encontrarás publicaciones con la categoría "Destinos". Explora cada publicación para obtener información completa y detallada sobre diversos destinos turísticos en Venezuela. 
+* _**Directorio**_: Nuestra sección de "Directorio" te permite acceder a una lista completa de empresas, lugares y servicios relacionados con el turismo en Venezuela. Utiliza el buscador interno y los filtros disponibles para encontrar fácilmente la información que necesitas.
+* _**Acerca**_: En la sección de "Acerca", encontrarás información detallada sobre Boarding Pass, incluyendo una descripción de nuestra empresa y los servicios que ofrecemos. Además, proporcionamos un tarifario para que puedas conocer nuestras opciones para beneficios adicionales.
+* _**Contacto**_: En la sección de "Contacto", hemos creado un formulario para que los usuarios puedan comunicarse con nosotros y enviarnos sus consultas, comentarios o sugerencias.
