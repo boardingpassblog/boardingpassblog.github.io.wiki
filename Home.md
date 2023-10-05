@@ -15,3 +15,15 @@ Aquí encontrarás información sobre cómo agregar contenido, desde publicacion
 * _**Directorio**_: Nuestra sección de "Directorio" te permite acceder a una lista completa de empresas, lugares y servicios relacionados con el turismo en Venezuela. Utiliza el buscador interno y los filtros disponibles para encontrar fácilmente la información que necesitas.
 * _**Acerca**_: En la sección de "Acerca", encontrarás información detallada sobre Boarding Pass, incluyendo una descripción de nuestra empresa y los servicios que ofrecemos. Además, proporcionamos un tarifario para que puedas conocer nuestras opciones para beneficios adicionales.
 * _**Contacto**_: En la sección de "Contacto", hemos creado un formulario para que los usuarios puedan comunicarse con nosotros y enviarnos sus consultas, comentarios o sugerencias.
+
+## Funcionalidades destacadas
+
+- [Banners](banners)
+- [Boletines](boletines)
+- [Contacto](contacto)
+- [Efemérides](efemerides)
+- [Entradas del directorio](entradas_del_directorio)
+- [Feed de Twitter](feed_de_twitter)
+- [Fondo musical](fondo_musical)
+- [Publicaciones](publicaciones)
+- [Reseñas](reseñas)
