@@ -19,7 +19,7 @@ Cada banner en nuestra página web está identificado de manera única, lo que f
 1. Accede a [Prose](https://prose.io/).
 2. Inicia sesión en tu cuenta de GitHub y accede al repositorio del proyecto [boardingpassblog.github.io](https://prose.io/#boardingpassblog/boardingpassblog.github.io).
 3. En la rama principal (main), navega hasta la carpeta [_data](https://prose.io/#boardingpassblog/boardingpassblog.github.io/tree/main/_data).
-4. En la carpeta _data, navega hasta el archivo [ads.yml](https://prose.io/#boardingpassblog/boardingpassblog.github.io/edit/main/_data/ads.yml).
+4. En la carpeta _data, navega hasta el archivo ads que corresponda con la página donde deseas colocar el banner.
 5. Puedes sustituir la información por defecto de cada uno de los atributos, por la requerida y pertinente.
 6. Es importante tomar en cuenta, que si se desea agregar el contador de clics se debe agregar el atributo de **event** con el nombre alusivo con el que se quiere llevar a cabo la contabilización de clics al banner y si se desea agregar el contador de vistas se debe agregar el atributo de **view** con el nombre alusivo con el que se quiere llevar a cabo la contabilización de vistas al banner.
 6. Una vez que tengas toda la información necesaria, selecciona la opción "Guardar".
